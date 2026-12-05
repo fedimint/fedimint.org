@@ -17,7 +17,7 @@ Fedimint uses **Chaumian eCash** — a cryptographic system where the federation
 Some things are outside eCash:
 
 - **Deposits and withdrawals** are normal bitcoin transactions. They are visible on-chain, and guardians see which deposit you claim and where a withdrawal goes.
-- **Lightning payments** go through a gateway, which sees the payment it routes for you.
+- **Lightning payments**: when a Lightning gateway routes a payment for you, it sees that payment.
 - **Your network connection** can reveal your IP address to guardians and gateways unless your wallet uses Tor or a similar tool.
 
 This is a fundamental improvement over third-party custodians like exchanges, who can see everything you do.
@@ -34,7 +34,7 @@ The social incentive is powerful: guardians who steal from their own friends, fa
 
 ### Availability Risk
 
-The federation keeps working while up to a third of its guardians (rounded down) are offline: 1 of 4, 2 of 7, 3 of 10. If more are offline, it stops until enough come back. If more than that lose their keys for good, the federation's Bitcoin can't be moved, so guardians should keep tested backups.
+The federation keeps working while fewer than one third of its guardians are offline: 1 of 4, 2 of 7, 3 of 10. If more are offline, it stops until enough come back. If more than that lose their keys for good, the federation's Bitcoin can't be moved, so guardians should keep tested backups.
 
 ### Debasement Risk
 
