@@ -51,6 +51,13 @@ section p {
   padding: 0px 10px 0px 10px;
 }
 
+/* Keep embedded videos within the blog column on narrow screens. */
+.blog-wrapper iframe[src*="/embed/"] {
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
 .navbar__inner {
   max-width: 1000px;
   margin: 0 auto;
